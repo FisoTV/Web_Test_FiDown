@@ -14,10 +14,10 @@ function sendEmail() {
           
           Email.send({ 
             Host: "smtp.elasticemail.com", 
-            Username : "fstestr@outlook.com", 
-            Password : "4628B26F39B169C801A36C1BF2BE4F426EF5", 
+            Username : "-", 
+            Password : "-", 
             To : email, 
-            From : "fstestr@outlook.com", 
+            From : "-", 
             Subject : "FiDown Verification", 
             Body : emailtext
           }).then(        
