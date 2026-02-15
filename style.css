@@ -1,0 +1,92 @@
+.nadpis {
+  text-align: center
+}
+
+.myButton {
+	background-color:#ffffff;
+	border-radius:28px;
+	border:1px solid #000000;
+	display:inline-block;
+	cursor:pointer;
+	color:#000000;
+	font-family:Arial;
+	font-size:17px;
+	padding:16px 31px;
+	text-decoration:none;
+	text-shadow:0px 1px 0px #000000;
+}
+
+.myButton1 {
+	background-color:#ff0000;
+	border-radius:28px;
+	border:1px solid #000000;
+	display:inline-block;
+	cursor:pointer;
+	color:#000000;
+	font-family:Arial;
+	font-size:17px;
+	padding:16px 31px;
+	text-decoration:none;
+	text-shadow:0px 1px 0px #000000;
+}
+
+.myButton2 {
+	background-color:#11ff00;
+	border-radius:28px;
+	border:1px solid #000000;
+	display:inline-block;
+	cursor:pointer;
+	color:#000000;
+	font-family:Arial;
+	font-size:17px;
+	padding:16px 31px;
+	text-decoration:none;
+	text-shadow:0px 1px 0px #000000;
+}
+
+.textbox {
+	border: 1px solid #848484;
+	-webkit-border-radius: 30px;
+	-moz-border-radius: 30px;
+	border-radius: 30px;
+	outline:0;
+	height:25px;
+	width: 275px;
+	padding-left:10px;
+	padding-right:10px;
+}        
+
+
+#footer {
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+}
+
+
+
+
+
+/* For the demo only */
+#contenti {
+    background: #D0E5FF;
+    padding: 20px;
+    color: #ffffff;
+    font-family: sans-serif;
+    font-weight: bold;
+    font-size: 14px;
+    line-height: 1.8;
+}
+#footer {
+    background: #0077ff;
+    line-height: 2;
+    text-align: center;
+    color: #;
+    font-size: 30px;
+    font-family: arial;
+    font-weight: bold;
+    text-shadow: 0 1px 0 #000000;
+    box-shadow: 0 0 15px #000000
+}
+
+a { text-decoration: none; }

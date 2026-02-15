@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width">
+    <title>FiDown</title>
+    <link href="style.css" rel="stylesheet" type="text/css" />
+    <link rel="shortcut icon" href="favicon.png"/>
+  </head>
+  <body onload="checkcookie()" bgcolor="black" text="white" style="font-family:'Arial'">
+    <script src="index.js">
+     
+    </script>
+    <div class="nadpis">
+    <h1>FiDown</h1><br><br><br>
+    <input class="textbox" type="text" placeholder="File name" id="name" name="name" value=""></input>
+    <br><br>
+    <input class="textbox" type="text" placeholder="File content" id="content" name="content" value=""></input>
+    <br><br>
+    <select class="textbox" name="format" id="format">
+    <option value=".txt">.txt</option>
+    <option value=".bat">.bat</option>
+    <option value=".html">.html</option>
+    <option value=".js">.js</option>
+    <option value=".exe">.exe</option>
+  </select>
+    <br><br>  
+    <a href="#" onclick="dnow()" class="myButton">Download</a>
+
+      <div id="footer">
+          We use cookies<br><a href="" onclick="acok()" class="myButton2">Accept</a><br><a href="" onclick="exit()" class="myButton1">Leave Site</a>
+        </div>
+      
+  </div></body>
+</html>
